@@ -1,0 +1,255 @@
+# Guía Práctica Experimental 1 - Programación Orientada a Objetos en Python
+
+## Datos del Estudiante
+
+- **Nombre:** AXEL
+- **IA Utilizada:** Claude (Anthropic) / ChatGPT
+- **Fecha:** Mayo 2026
+
+## Estructura del Proyecto
+
+├── main.py # Menú principal del sistema
+├── core/
+│ ├── menu.py # Lógica de navegación entre bloques
+│ └── pantalla.py # Utilidades de pantalla (gotoxy, Frame, limpiar)
+├── blocks/
+│ ├── block_0/init.py # Introducción a la POO
+│ ├── block_1/init.py # Constructor init
+│ ├── block_2/init.py # Variables y Tipos de Datos
+│ ├── block_3/init.py # Operadores
+│ ├── block_4/init.py # Entrada y Salida
+│ ├── block_5/init.py # Condicionales
+│ ├── block_6/init.py # Bucles
+│ ├── block_7/init.py # Funciones
+│ ├── block_8/init.py # Listas
+│ ├── block_9/init.py # Tuplas
+│ ├── block_10/init.py # Diccionarios
+│ ├── block_11/init.py # Conjuntos (set)
+│ ├── block_12/init.py # Excepciones
+│ ├── block_13/init.py # Decoradores
+│ ├── block_14/init.py # Unpacking
+│ ├── block_15/init.py # Funciones de Orden Superior
+│ ├── block_16/init.py # Archivos y JSON
+│ └── block_17/init.py # Mixins
+└── README.md
+
+
+
+## Documentación de Prompts por Bloque
+
+### Bloque 0: Introducción a la POO
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame qué es la Programación Orientada a Objetos en Python, la diferencia entre clase y objeto, y dame ejemplos prácticos de cada uno." |
+| **Prompt para proceso similar** | "Genera un ejercicio similar donde deba modelar un sistema de ventas con clases como Cliente, Producto y Venta. Incluye la creación de objetos." |
+| **Resolución propia** | Se creó la clase Persona con atributos nombre y edad, y se instanciaron 3 objetos diferentes. Se identificaron 5 clases para un sistema de biblioteca: Libro, Usuario, Prestamo, Autor, Categoria. |
+
+---
+
+### Bloque 1: El Constructor __init__
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame cómo funciona el método __init__ en Python, para qué sirve self, y cómo hacer validaciones dentro del constructor." |
+| **Prompt para proceso similar** | "Genera un ejercicio donde deba crear una clase Vehiculo con validaciones en el constructor: placa no vacía, año entre 1900 y 2026, y precio no negativo." |
+| **Resolución propia** | Se creó la clase Producto con validación de precio negativo. También se creó la clase Estudiante con constructor alternativo @classmethod desde_diccionario. |
+
+---
+
+### Bloque 2: Variables y Tipos de Datos
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame los tipos de datos en Python: int, float, str, bool, list, tuple, dict, set. También cómo funciona el slicing y el acceso por índice." |
+| **Prompt para proceso similar** | "Genera un ejercicio donde declare una lista de 7 elementos, muestre el primero, el último y un slice [2:5]. También muestre el primer carácter de un string." |
+| **Resolución propia** | Se declararon variables de cada tipo y se practicó acceso por índice y slicing en listas y strings. |
+
+---
+
+### Bloque 3: Operadores
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame los operadores aritméticos, de comparación y lógicos en Python. También la diferencia entre == y is, y la precedencia de operadores." |
+| **Prompt para proceso similar** | "Genera un ejercicio donde calcule diferentes operaciones con a=15 y b=3, y luego explique por qué [1,2] is [1,2] da False pero == da True." |
+| **Resolución propia** | Se trabajó con a=20, b=4 calculando suma, resta, multiplicación, división, módulo y potencia. Se demostró la diferencia entre == y is con listas idénticas. |
+
+---
+
+### Bloque 4: Entrada y Salida
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame cómo funciona input() y print() en Python, el uso de f-strings, y el casting de tipos. ¿Qué error común ocurre al no convertir el input?" |
+| **Prompt para proceso similar** | "Genera un ejercicio donde pida nombre, edad y altura. Luego muestre un mensaje con f-string y calcule el año de nacimiento aproximado." |
+| **Resolución propia** | Se solicitaron nombre y edad, se mostró mensaje personalizado. También se solicitaron dos números para calcular suma y promedio. |
+
+---
+
+### Bloque 5: Condicionales
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame las estructuras if, elif, else en Python, el operador ternario, y el match-case de Python 3.10+." |
+| **Prompt para proceso similar** | "Genera un ejercicio que clasifique la velocidad del viento: calma (<1 km/h), brisa (1-20), ventoso (21-50), fuerte (>50)." |
+| **Resolución propia** | Se implementó programa para determinar si un número es par o impar, asignación de calificación por letras (A,B,C,D) según nota numérica, y sistema de login con credenciales admin/123. |
+
+---
+
+### Bloque 6: Bucles
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame while, for, range(), enumerate(), break, continue y list comprehension en Python." |
+| **Prompt para proceso similar** | "Genera un ejercicio que imprima los números pares del 2 al 20 con for, luego con while, y finalmente cree una lista de impares usando list comprehension." |
+| **Resolución propia** | Se implementaron bucles while y for, se practicó enumerate() en listas, y se crearon list comprehensions. |
+
+---
+
+### Bloque 7: Funciones
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame cómo definir funciones en Python, parámetros por defecto, *args, **kwargs, lambda y recursividad." |
+| **Prompt para proceso similar** | "Genera un ejercicio con una función recursiva para la serie de Fibonacci, una función lambda para el triple de un número, y una función *args que sume números." |
+| **Resolución propia** | Se implementó función para calcular el doble, función con *args para sumar elementos, y función recursiva para factorial de 5. |
+
+---
+
+### Bloque 8: Listas
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame los métodos de listas en Python: append, extend, insert, pop, remove, sort, reverse. También la diferencia entre copia por referencia y copia real." |
+| **Prompt para proceso similar** | "Genera un ejercicio donde cree una lista vacía, agregue 4 frutas con append(), ordénela alfabéticamente, y demuestre qué pasa al hacer copia = lista y modificar la copia." |
+| **Resolución propia** | Se creó lista con append(), se ordenó con sort(), se calcularon suma, máximo y mínimo de una muestra, y se demostró el efecto de la copia por referencia. |
+
+---
+
+### Bloque 9: Tuplas
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame qué son las tuplas en Python, por qué son inmutables, y cómo funciona el unpacking." |
+| **Prompt para proceso similar** | "Genera un ejercicio donde cree una tupla de 5 colores, intente modificar el primero (capturando el error), y luego use unpacking para asignar primero, *resto." |
+| **Resolución propia** | Se creó tupla de 4 elementos, se demostró la inmutabilidad capturando TypeError, se practicó unpacking con a,b,*resto, y se recorrió lista de coordenadas. |
+
+---
+
+### Bloque 10: Diccionarios
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame cómo funcionan los diccionarios en Python: acceso con [] y get(), agregar/modificar/eliminar claves, y métodos keys(), values(), items()." |
+| **Prompt para proceso similar** | "Genera un ejercicio donde cree un diccionario de un libro (título, autor, año), acceda a los valores de diferentes formas, itere con items(), y demuestre la mutación por referencia." |
+| **Resolución propia** | Se creó diccionario persona, se accedió con [] y get(), se iteró con items(), y se demostró la mutación por referencia al modificar una copia. |
+
+---
+
+### Bloque 11: Conjuntos (set)
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame qué son los sets en Python, sus propiedades (sin duplicados, sin orden), y las operaciones matemáticas: unión, intersección, diferencia." |
+| **Prompt para proceso similar** | "Genera un ejercicio con dos conjuntos de números, calcule unión, intersección, diferencia y diferencia simétrica. Luego elimine duplicados de una lista usando set()." |
+| **Resolución propia** | Se crearon conjuntos A y B, se calcularon unión, intersección y diferencia. Se eliminaron duplicados de lista y se calculó diferencia simétrica. |
+
+---
+
+### Bloque 12: Excepciones
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame el manejo de excepciones con try/except/else/finally en Python. ¿Qué tipos de errores son comunes y cómo capturarlos específicamente?" |
+| **Prompt para proceso similar** | "Genera un ejercicio que capture ValueError al convertir input a entero, IndexError al acceder índice inválido en lista, y ZeroDivisionError en una división." |
+| **Resolución propia** | Se capturó ValueError al convertir texto a entero, IndexError al acceder índice 5 en lista de 3 elementos, y ZeroDivisionError en división por cero. |
+
+---
+
+### Bloque 13: Decoradores
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame qué son los decoradores en Python, cómo funcionan con @sintaxis, y para qué sirven en casos reales (logs, validaciones, autenticación)." |
+| **Prompt para proceso similar** | "Genera un decorador que mida el tiempo de ejecución de una función y otro que verifique que el argumento sea positivo antes de ejecutar." |
+| **Resolución propia** | Se creó decorador que imprime "Iniciando..." antes de ejecutar, y decorador que verifica argumento positivo para calcular cuadrado. |
+
+---
+
+### Bloque 14: Unpacking
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame el unpacking en Python: cómo funciona con listas, tuplas, diccionarios, y en llamadas a funciones con *args y **kwargs." |
+| **Prompt para proceso similar** | "Genera un ejercicio donde desempaquete (5,10,15,20,25) en primero, *mitad, ultimo. Luego combine dos diccionarios con ** y pase una lista como argumentos a una función." |
+| **Resolución propia** | Se desempaquetó tupla (10,20,30,40,50) en primera, *mitad, ultima. Se usó *lista para pasar argumentos a función multiplicar, y se combinaron diccionarios con **. |
+
+---
+
+### Bloque 15: Funciones de Orden Superior
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame qué son las funciones de orden superior en Python: map(), filter(), reduce(). Dame ejemplos prácticos de cada una." |
+| **Prompt para proceso similar** | "Genera un ejercicio que use map() para convertir una lista de grados Celsius a Fahrenheit, filter() para obtener números impares, y reduce() para calcular el producto de todos." |
+| **Resolución propia** | Se usó map() para incrementar en 1 cada elemento, filter() para obtener valores mayores a 3, y reduce() para multiplicar todos los elementos. |
+
+---
+
+### Bloque 16: Archivos y JSON
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame cómo trabajar con archivos en Python: modos r, w, a, x. También cómo usar json.dump() y json.load() para serializar/deserializar datos." |
+| **Prompt para proceso similar** | "Genera un ejercicio que guarde una lista de tareas en un archivo JSON, la cargue, y muestre las tareas pendientes. También escriba y lea un archivo de texto plano." |
+| **Resolución propia** | Se escribió y leyó archivo de texto con "Python". Se guardó diccionario {"x":10,"y":20} en JSON y se volvió a cargar. Se guardó lista de usuarios en JSON y se recorrió. |
+
+---
+
+### Bloque 17: Mixins
+
+| Campo | Contenido |
+|-------|-----------|
+| **IA utilizada** | Claude (Anthropic) |
+| **Prompt para entender** | "Explícame qué son los Mixins en Python, cómo se implementan con herencia múltiple, y cuándo es útil usarlos en lugar de herencia simple." |
+| **Prompt para proceso similar** | "Genera un ejercicio con un mixin LoggerMixin que tenga un método log(mensaje), y otro mixin ValidacionMixin con validar_telefono(). Luego crea una clase Contacto que use ambos mixins." |
+| **Resolución propia** | Se creó PromedioMixin con calcular_promedio(), ValidacionMixin con validar_email() y validar_edad(), y ExportarMixin con exportar_json() y exportar_csv(). Se integraron en clases Estudiante, Usuario y Reporte. |
+
+Navegación en el Menú
+Usa los números del 0 al 17 para seleccionar un bloque
+
+[E] → Submenú de ejercicios sueltos (0-17)
+
+[S] → Salir del sistema
+
+Dentro de cada bloque: [1], [2], [3] para ver ejercicios
+
+Navegación entre ejercicios: [S]iguiente, [A]nterior, [R]egresar
+
+## Requisitos de Instalación y Ejecución
+
+### Requisitos
+- Python 3.8 o superior
+- Sistema operativo: Windows / Linux / macOS
+
+### Ejecución del Programa
+```bash
+python main.py
